@@ -1,0 +1,7 @@
+/.local/
+/交付/
+/*.cmd
+/*.o
+/client
+/server
+/pool_test
